@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 265 1150 739" width="1150" height="739" role="img" aria-label="Azygen POS icon">
+<title>Azygen POS — editable vector icon</title>
+<desc>Vector recreation of the Azygen POS icon using paths and gradients, without a background.</desc>
+<defs>
+  <linearGradient id="blueA" x1="0.15" y1="1" x2="0.82" y2="0.05" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#00134b"/><stop offset=".42" stop-color="#064abb"/><stop offset="1" stop-color="#078fff"/></linearGradient>
+  <linearGradient id="blueTop" x1=".26" y1=".2" x2=".86" y2=".95"><stop stop-color="#001643"/><stop offset=".6" stop-color="#003580"/><stop offset="1" stop-color="#0052a8"/></linearGradient>
+  <linearGradient id="greenSweep" x1=".15" y1="1" x2=".86" y2=".15"><stop stop-color="#009b4f"/><stop offset=".50" stop-color="#18ba38"/><stop offset="1" stop-color="#49e42e"/></linearGradient>
+  <linearGradient id="greenLeg" x1=".08" y1=".26" x2=".94" y2=".86"><stop stop-color="#005a43"/><stop offset=".32" stop-color="#039b42"/><stop offset="1" stop-color="#54e635"/></linearGradient>
+  <linearGradient id="base" x1=".06" y1=".1" x2=".92" y2="1"><stop stop-color="#0062cf"/><stop offset=".17" stop-color="#003c8e"/><stop offset=".60" stop-color="#001a52"/><stop offset="1" stop-color="#001239"/></linearGradient>
+  <linearGradient id="frontBezel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#034baa"/><stop offset=".44" stop-color="#00347e"/><stop offset=".96" stop-color="#002059"/></linearGradient>
+  <linearGradient id="blueDisplay" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00a5fa"/><stop offset=".46" stop-color="#008cff"/><stop offset="1" stop-color="#0064e2"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f6fbff"/><stop offset="1" stop-color="#c6d8f1"/></linearGradient>
+  <linearGradient id="fold" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#8baacb"/><stop offset=".5" stop-color="#d4e5f8"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="button" x1=".12" y1="0" x2=".72" y2="1"><stop stop-color="#fff"/><stop offset=".78" stop-color="#edf5ff"/><stop offset="1" stop-color="#c6d8ee"/></linearGradient>
+  <linearGradient id="enter" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#78fa2c"/><stop offset="1" stop-color="#13ce28"/></linearGradient>
+  <linearGradient id="blueLine" x1="0" y1=".5" x2="1" y2=".5"><stop stop-color="#849fbd"/><stop offset="1" stop-color="#6e92be"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="145%" height="150%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<!-- Folded blue A mark -->
+<path d="M89 895 C84 885 92 870 103 851 L394 354 C425 303 452 296 493 296 H574 C598 296 612 310 629 336 L676 416 L509 441 L374 716 L104 900 C95 908 89 902 89 895Z" fill="url(#blueA)"/>
+<path d="M573 296 C600 296 615 309 629 333 L745 515 C704 503 674 540 674 596 H582 L509 441 L565 314 C570 304 572 299 573 296Z" fill="url(#blueTop)"/>
+<path d="M575 297 C593 295 605 305 615 319" stroke="#0b6fd8" stroke-opacity=".44" stroke-width="3" fill="none"/>
+<!-- Green forward ribbon, sweeping left to right -->
+<path d="M88 889 C121 867 289 763 428 666 C489 626 516 614 562 614 H648 C684 614 696 634 718 688 L747 738 C715 708 679 690 651 698 C620 704 598 730 566 757 L388 902 C340 942 316 951 261 951 H144 C109 951 88 931 86 905 C85 898 86 893 88 889Z" fill="url(#greenSweep)"/>
+<!-- Green folded downstroke -->
+<path d="M650 698 C682 688 710 718 729 757 L840 959 H713 C683 959 654 944 638 911 L568 757 C598 731 621 705 650 698Z" fill="url(#greenLeg)"/>
+<path d="M88 890 L371 720" stroke="#d0fbe8" stroke-width="1.6" stroke-opacity=".74" fill="none"/>
+<!-- Behind-terminal face and housing -->
+<path d="M708 513 C722 511 760 510 793 509 L967 517 C997 519 1006 530 1020 561 L1162 852 C1172 875 1180 906 1170 925 C1160 950 1144 968 1112 970 H900 C875 970 863 958 847 934 L705 674 C687 639 668 600 673 564 C679 536 689 516 708 513Z" fill="url(#base)"/>
+<path d="M703 516 C685 532 671 549 671 575 C668 593 679 606 683 615 C687 577 704 544 725 529 L783 519Z" fill="#0376da"/>
+<!-- Paper receipt emerging above the POS machine -->
+<path d="M733 510 C733 475 720 443 707 433 C705 407 724 391 742 391 C758 389 766 409 779 440 L798 511Z" fill="url(#fold)"/>
+<path d="M742 393 C744 382 763 388 787 386 L905 385 C934 384 948 393 955 419 L987 565 H795 L765 445 C759 418 750 395 742 393Z" fill="url(#paper)"/>
+<path d="M804 443 L922 438" stroke="url(#blueLine)" stroke-width="14" stroke-linecap="round"/>
+<path d="M814 480 L929 476" stroke="url(#blueLine)" stroke-width="14" stroke-linecap="round"/>
+<path d="M822 515 L889 512" stroke="url(#blueLine)" stroke-width="14" stroke-linecap="round"/>
+<!-- Overlapping front panel -->
+<path d="M711 515 C734 507 746 513 761 538 C772 556 788 566 810 565 L996 556 C1019 553 1029 562 1040 583 L1163 861 C1172 881 1172 901 1165 916 C1156 946 1137 967 1109 968 H902 C875 968 855 952 845 925 L714 649 C698 615 680 571 687 545 C690 529 698 518 711 515Z" fill="url(#frontBezel)"/>
+<path d="M710 522 C728 516 745 523 755 542 C769 566 777 573 801 574 L999 565 C1017 562 1026 569 1036 589 L1151 860 C1159 880 1161 901 1153 913 C1146 927 1133 933 1112 933 L903 930 C879 930 865 916 854 894 L719 621 C700 587 688 550 710 522Z" fill="#001c53"/>
+<path d="M774 575 Q786 557 808 562 L997 554 Q1024 553 1037 577 L1054 613" fill="none" stroke="#137deb" stroke-width="8" stroke-linecap="round"/>
+<!-- Screen -->
+<path d="M816 599 L990 589 C1004 587 1011 594 1017 607 L1068 714 C1077 733 1066 746 1052 746 H870 C859 746 852 741 847 729 L806 628 C798 610 801 603 816 599Z" fill="url(#blueDisplay)"/>
+<!-- Contactless payment mark -->
+<path d="M907 647 C925 657 928 672 914 687" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M923 635 C947 655 954 680 938 700" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M944 623 C975 650 978 681 962 707" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<!-- Keypad with perspective, raised buttons -->
+<g stroke="#d2e4f6" stroke-width=".9" fill="url(#button)">
+  <path d="M879 766 L913 765 Q925 764 927 775 L933 784 Q936 793 924 794 H889 Q880 794 876 785 L871 776 Q868 768 879 766Z"/>
+  <path d="M952 763 L991 762 Q1003 761 1006 772 L1009 780 Q1013 789 1002 792 H960 Q952 792 948 783 L945 772 Q942 765 952 763Z"/>
+  <path d="M1030 759 L1072 757 Q1081 756 1084 767 L1087 779 Q1089 786 1078 787 H1037 Q1028 787 1025 780 L1021 770 Q1019 762 1030 759Z"/>
+  <path d="M894 808 L931 806 Q942 805 945 815 L949 825 Q952 836 940 837 H902 Q893 837 890 828 L887 817 Q886 810 894 808Z"/>
+  <path d="M970 805 L1013 803 Q1022 802 1026 812 L1029 823 Q1031 831 1021 833 H979 Q970 833 966 824 L963 815 Q961 806 970 805Z"/>
+  <path d="M1046 803 L1087 801 Q1096 800 1100 810 L1105 819 Q1109 830 1097 831 H1057 Q1049 831 1045 822 L1040 814 Q1036 805 1046 803Z"/>
+  <path d="M913 855 L947 854 Q958 852 961 863 L966 875 Q968 883 958 883 H920 Q910 883 906 876 L903 865 Q901 856 913 855Z"/>
+  <path d="M988 852 L1027 850 Q1037 849 1040 860 L1044 872 Q1046 881 1035 881 H998 Q988 881 984 873 L980 863 Q977 855 988 852Z"/>
+</g>
+<path d="M1061 850 L1106 846 Q1115 845 1118 855 L1124 870 Q1126 878 1116 882 H1073 Q1062 882 1058 872 L1054 860 Q1052 853 1061 850Z" fill="url(#enter)" stroke="#0dc943" stroke-width="2"/>
+</svg>
